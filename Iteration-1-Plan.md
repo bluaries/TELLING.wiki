@@ -4,7 +4,7 @@
 ## Acceptance Criteria
 1. Finish the project proposal and mockups for each page.
 
-2. Has a Github repo for work on this project.
+2. Has a Github repository for work on this project.
 
 3. Everyone knows what to do.
 
@@ -13,7 +13,7 @@
 
 Our iteration 1 is too late. it must be done within 5-11 Oct but in that duration we have a lot of work and some people has a midterm exam in other subject, So we postpone our iteration during 12-19 Oct (one week late).
 
-**TA**
-**14 Oct 2020**
-Start implementing the models, the views for each pages -- this could be done using user journey/mockup/ what James taught in class. These thing would be more obvious if an actual detailed plans have been written 
+**TA (14 Oct 2020)**
+
+Start implementing the models, the views for each pages -- this could be done using user journey/mockup/ what James taught in class. These thing would be more obvious if an actual detailed plans have been written. 
 
