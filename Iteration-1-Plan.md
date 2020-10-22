@@ -1,8 +1,5 @@
-# Iteration 1 Plan
-## Goal
-1. Complete the project proposal and mockups.
-2. Create Github repository and plan about the project task.
-
+## Iteration 1 Plan
+**Goal**: This iteration our goal is finish the project proposal and also mockups for this project. Create Github repository and plan about the project work.
 ## Acceptance Criteria
 1. Finish the project proposal and mockups for each page.
 2. Github repository has been created for work on this project.
