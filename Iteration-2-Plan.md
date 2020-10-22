@@ -1,10 +1,9 @@
-## Iteration 2 Plan
-**Goal**: To be added.
-## Features
-To be added.
+# Iteration 1 Plan
+## Goal
+Create the home and the login page.
 
 ## Acceptance Criteria
-To be added.
+The home and the login page have been created
 
-## Retrospective and TA Suggestions
+## Retrospective and TA suggestions
 To be added.
