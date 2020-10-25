@@ -9,4 +9,4 @@
 The home and the login page have been created
 
 ## Retrospective and TA suggestions
-To be added.
+**25 October 2020**
