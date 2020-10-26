@@ -10,7 +10,7 @@
 
 Our iteration 1 is too late. it must be done within 5-11 Oct but in that duration we have a lot of work and some people has a midterm exam in other subject, So we postpone our iteration during 12-19 Oct (one week late).
 
-**14 October 2020 (from TA)**
+**14 October 2020 (TA's)**
 
 Start implementing the models and the views for each pages. (Could be done using user journey/mockup/ what are taught in class). These thing would be more obvious if an actual detailed plans have been written.
 
