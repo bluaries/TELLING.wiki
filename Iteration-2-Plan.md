@@ -18,3 +18,7 @@ The home and the login page have been created
 - ***What could have been improved?***
   - The login page with regular registration.
   - Homepage can display a story card.
+
+**26 October 2020** (TA's)
+
+To be added.
