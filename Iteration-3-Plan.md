@@ -1,7 +1,7 @@
 ## Iteration 3 Plan
 **Goal**: Login with OAuth can be use.
 ## Features
-1.User can login with OAuth.
+1. Users can login with OAuth.
 
 ## Acceptance Criteria
 To be added.
