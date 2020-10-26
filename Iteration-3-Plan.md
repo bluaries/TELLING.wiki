@@ -1,5 +1,5 @@
 ## Iteration 3 Plan
-**Goal**: Login with OAuth can be use.
+**Goal**: OAuth registration can be useก.
 ## Features
 1. Users can login with OAuth.
 
