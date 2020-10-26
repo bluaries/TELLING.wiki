@@ -14,7 +14,7 @@ The home and the login page have been created
   - The home page is almost finished.
 - ***What didn't go well?***
   - The login page is still not worked, including regular registration.
-  - Story card on homepage that has not added yet.
+  - Story card on homepage hasn't been added yet.
 - ***What could have been improved?***
   - The login page with regular registration.
-  - Homepage can displays a story card.
+  - Homepage can display a story card.
