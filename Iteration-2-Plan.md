@@ -19,7 +19,9 @@ The homepage and login page have been created.
   - The login page with regular registration.
   - Homepage can displays a story card.
 
-**26 October 2020** (TA's)
+**31 October 2020** (TA's)
 
-To be added.
-
+- Why are you merging between feature branches(?) and re-merging some branches into master? In Feature Branching, once a branch has been merged, it's done. If there's any bugs, you branch a new branch out of the mainline (master) to fix it. The commit history looks confusing if you re-merge.
+- If you are merging between feature branches because you want different people to work on different branches, that's fine, but do name the branches first by feature and then by name. (But then it complicates the merging process.)
+- If it's because the feature is too complex and you need to split it into different PRs, that's very contrived. Maybe considering smaller PRs next time. But for the current situation, if you really want to do that, you should branch from the base feature branch, not from the mainline or somewhere else, so that when you merge it back to the feature branch, the history is not that messy.
+- If it is because you want a feature of another branch that is not merged into the mainline yet, consider separating that part of the feature you want into a PR of its own. Cherry-pick the unfinished part of the feature into another branch and merge the finished feature you want to use into the mainline, then branch from the mainline.
