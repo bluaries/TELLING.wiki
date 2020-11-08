@@ -5,7 +5,7 @@
 2. Users can login with Facebook OAuth.
 
 ## Acceptance Criteria
-To be added.
+OAuth registration by using Google and Facebook can be used.
 
 ## Retrospective and TA suggestions
 To be added.
