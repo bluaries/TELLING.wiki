@@ -12,6 +12,7 @@
 **8 November 2020**
 - ***What went well?***
   - Register page and OAuth(with FB and google) are done.
+![](https://user-images.githubusercontent.com/47844417/98500077-0761b680-227e-11eb-8d0b-5d1dfec231f3.png)
 - ***What didn't go well?***
   - Misunderstanding about working time. On iteration3 task board specifies an iteration length of 2 weeks, so there is a large discrepancy in iteration3 and iteration4. Especially on feature OAuth.
 ![](https://user-images.githubusercontent.com/47844417/98489801-1b97ba80-2262-11eb-9a85-09a2721b49eb.png)
