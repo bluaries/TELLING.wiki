@@ -14,9 +14,6 @@
   - Register page and OAuth(with FB and google) are done.
 - ***What didn't go well?***
   - Misunderstanding about working time. On iteration3 task board specifies an iteration length of 2 weeks, so there is a large discrepancy in iteration3 and iteration4. Especially on feature OAuth.
-
-![iteration length of 2 weeks](https://imgur.com/lc2rElP)
-
   - Still working on feature create story page.
 - ***What could have been improved?***
   - Done a feature create story page.
