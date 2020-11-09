@@ -14,6 +14,7 @@
 - ***What went well?***
   - Homepage can displays a story card(sample story).
 ![](https://user-images.githubusercontent.com/47844417/98499559-7211f280-227c-11eb-94cf-e390b84847bc.png)
+![](https://user-images.githubusercontent.com/47844417/98500260-97076500-227e-11eb-8cc2-333f10bce27c.jpg)
   - Done basic registration.
 ![](https://user-images.githubusercontent.com/47844417/98499733-f4021b80-227c-11eb-9044-391ec7841a13.png)
 - ***What didn't go well?***
