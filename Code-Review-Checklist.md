@@ -192,10 +192,6 @@ Follow <a href="https://www.python.org/dev/peps/pep-0008/">PEP 8</a>
 <li>Prefixed with “is” for boolean variables or methods returning boolean function
 </li> 
 </ul>
-</li> 
-</ul>
-
-
    </td>
   </tr>
   <tr>
@@ -204,21 +200,47 @@ Follow <a href="https://www.python.org/dev/peps/pep-0008/">PEP 8</a>
    <td>
 <ul>
 
-<li>Maintainability
-
-<li>Reliability
-
-<li>Extensibility
-
-<li>Security
-
-<li>Performance 
-
-<li>Usability
-
-<li>Reusability
-</li>
+<li><strong>Maintainability</strong>
+<ul>
+<li>The application should require the least amount of effort to support in near future
+<li>It should be easy to identify and fix a defect
 </ul>
-   </td>
-  </tr>
-</table>
+
+<li><strong>Reliability</strong>
+<ul>
+<li>Code should be self-explanatory
+<li>Get a feel of story reading, while going through the code 
+<li>Use appropriate name for variables, functions and classes
+<li>If you are taking more time to understand the code, then either code needs refactoring
+</ul>
+
+<li><strong>Extensibility</strong>
+<ul>
+<li>Easy to add enhancements with minimal changes to the existing code 
+<li>One component should be easily replaceable by a better component
+</ul>
+
+<li><strong>Security</strong>
+<ul>
+<li>Authentication, authorization, input data validation against security threats such as <a href="http://www.w3schools.com/sql/sql_injection.asp">SQL injections</a> and <a href="https://www.owasp.org/index.php/Cross-site_Scripting_(XSS)">Cross Site Scripting</a> (XSS), encrypting the sensitive data (passwords, credit card information etc.)
+</ul>
+
+<li><strong>Performance</strong> 
+<ul>
+<li>Use a data type that best suits the needs such as StringBuilder, generic collection classes 
+<li>Lazy loading, asynchronous and parallel processing
+<li>Caching and session/application data
+</ul>
+
+<li><strong>Usability</strong>
+<ul>
+<li>Put yourself in the shoes of a end-user and ascertain, if the user interface/API is easy to understand and use 
+<li>If you are not convinced with the user interface design, then start discussing your ideas with the business analyst
+</ul>
+
+<li><strong>Reusability</strong> 
+<ul>
+<li>Do not Repeat Yourself The same code should not be repeated more than twice 
+<li>Consider reusable services, functions and components
+<li>Consider generic functions and classes
+</u>
