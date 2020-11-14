@@ -3,6 +3,10 @@ TELLING Project Wiki
 * [[Vision Statement]]
 * [[Requirements]]
 
+Code Review
+* [[Code Review Script]]
+* [[Code Review Checklist]]
+
 Iterations
 > * [[Iteration 1 Plan]]
 > * [[Iteration 2 Plan]]
