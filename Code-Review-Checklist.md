@@ -165,7 +165,7 @@ Follow <a href="https://www.python.org/dev/peps/pep-0008/">PEP 8</a>
  
 <li>Don’t use the old %s style string formatting
  
-<li>Use the <a href="https://docs.python.org/2/library/stdtypes.html#str.format">new .format() method</a>
+<li>Use the new .format() method</a>
 </li> 
 </ul>
 
