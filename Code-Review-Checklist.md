@@ -12,7 +12,7 @@
    </td>
   </tr>
   <tr>
-   <td><strong>Code Formatting</strong>
+   <td rowspan="4" ><strong>Code Formatting</strong>
    </td>
    <td>
 <ul>
@@ -65,9 +65,19 @@ Follow <a href="https://www.python.org/dev/peps/pep-0008/">PEP 8</a>
 <li>CapitalizedWords for class
 </li> 
 </ul>
-
+</li> 
+</ul>
+</li> 
+</ul>
+   </td>
+  </tr>
+  <tr>
+   <td>
+<ul>
 
 <li><strong>HTML</strong>
+<ul>
+<li>Always declare document type
 
 <li>Always declare document type
 
@@ -106,8 +116,16 @@ Follow <a href="https://www.python.org/dev/peps/pep-0008/">PEP 8</a>
 <li>Use lowercase for element and attribute
 </li> 
 </ul>
+</li> 
+</ul>
+   </td>
+  </tr>
+  <tr>
+   <td>
+<ul>
 
 <li><strong>CSS</strong>
+<ul>
 
 <li>Use double quotes
 
@@ -132,9 +150,16 @@ Follow <a href="https://www.python.org/dev/peps/pep-0008/">PEP 8</a>
 </ul>
 
 <li>Use /* text */ for comment
+</li>
+</ul>
+   </td>
+  </tr>
+  <tr>
+   <td>
+<ul>
 
 <li><strong>JavaScript</strong>
-
+<ul>
 <li>Use 2 spaces per indentation 
 <ul>
  
@@ -164,19 +189,13 @@ Follow <a href="https://www.python.org/dev/peps/pep-0008/">PEP 8</a>
  
 <li>Prefixed with “on” for event handlers and callback functions 
  
-<li>Prefixed with “is” for boolean variables or methods returning boolean functions
+<li>Prefixed with “is” for boolean variables or methods returning boolean function
 </li> 
 </ul>
 </li> 
 </ul>
-</li> 
-</ul>
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
+
+
    </td>
   </tr>
   <tr>
@@ -202,13 +221,4 @@ Follow <a href="https://www.python.org/dev/peps/pep-0008/">PEP 8</a>
 </ul>
    </td>
   </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
 </table>
-
-
-
