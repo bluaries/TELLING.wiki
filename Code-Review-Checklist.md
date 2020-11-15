@@ -77,7 +77,6 @@ Follow <a href="https://www.python.org/dev/peps/pep-0008/">PEP 8</a>
 
 <li><strong>HTML</strong>
 <ul>
-<li>Always declare document type
 
 <li>Always declare document type
 
