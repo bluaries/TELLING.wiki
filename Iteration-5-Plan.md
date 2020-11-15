@@ -1,9 +1,15 @@
 ## Iteration 5 Plan
-**Goal**: to be added.
+**Goal**: A working application with create and show a story page in scroll mode and create story in click-to-read mode.
 ## Features
-to be added.
+1. Users can write an articles in scroll mode.
+2. Users can view an articles in scroll mode
+3. Users can write an articles in click-to-read mode.
 
 ## Acceptance Criteria
-to be added.
+1. Story page which users can write an articles can be used.
+2. Application can displays all stories, allows an authenticated user.
+3. All navigation links work correctly.
+4. Text including CSS styling is easy to read on the screen.
+
 ## Retrospective and TA suggestions
 to be added.
