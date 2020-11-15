@@ -2,8 +2,8 @@
 **Goal**: A working web application that displays the homepage and the login page.
 
 ## Features
-1. Users can view a sample story card and search button in the homepage.
-2. Users can view the login interface in the login page.
+1. A visitor can view a sample story card and search button in the homepage.
+2. A visitor can view the login interface in the login page.
 
 ## Acceptance Criteria
 The homepage and login page have been created.
