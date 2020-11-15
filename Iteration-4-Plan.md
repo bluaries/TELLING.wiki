@@ -8,6 +8,9 @@
 ## Acceptance Criteria
 1. Story page which users can write an articles can be used.
 2. Register page can be used.
+3. All navigation links work correctly.
+4. Text including CSS styling is easy to read on the screen.
+
 ## Retrospective and TA suggestions
 **8 November 2020**
 - ***What went well?***
