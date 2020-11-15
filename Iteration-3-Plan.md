@@ -8,6 +8,8 @@
 ## Acceptance Criteria
 1. OAuth registration by using Google and Facebook can be used.
 2. Displays story card with story title and author name.
+3. All navigation links work correctly.
+4. Text including CSS styling is easy to read on the screen.
 
 ## Retrospective and TA suggestions
 **2 November 2020**
