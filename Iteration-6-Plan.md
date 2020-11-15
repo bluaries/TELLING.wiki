@@ -1,4 +1,4 @@
-## Iteration 5 Plan
+## Iteration 6 Plan
 **Goal**: This iteration we'll improve our application to add search by category and continuous work on create and show a story page in click-to-read mode.
 ## Features
 1. Users can write an articles in click-to-read mode.
