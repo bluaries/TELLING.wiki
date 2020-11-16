@@ -36,3 +36,7 @@
 *     ⤷ Merge branch 'url-mapping' into 'master'
 *   ""stylesheet adjustment"" (Nov 2) — What adjustments? Why?
 *     ⤷ ""Move CSS from internal to external"""
+
+**Suggesstion**
+
+• I don't think you should use tasks as GitHub Issues. Issues are issues, tasks are tasks. I believe they made connecting issues to GitHub Project possible to create a task board for fixing issues and bugs (which also integrates to connecting issues to PRs). I am no authority on this, however.
