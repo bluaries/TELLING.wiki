@@ -26,4 +26,13 @@
   - Web application with user authentication with OAuth.
 
 **TA's**
-- To be added.
+- Bad commit messages:
+* ""change branch name"" (Oct 26) — The branch name isn't ever changed by a commit.
+*   ""push branch"" (Oct 27) — No detail.
+*   ""demo static sites"" (Nov 1)
+*   ""mapping url with index and detail"" (Nov 1) — Traditionally we use imperative form for commit messages
+*     ⤷ ""Map urls for index and detail page""
+*   ""fix conflict"" (Nov 1) — A merge commit should tell what it merges or reference a PR
+*     ⤷ Merge branch 'url-mapping' into 'master'
+*   ""stylesheet adjustment"" (Nov 2) — What adjustments? Why?
+*     ⤷ ""Move CSS from internal to external"""
