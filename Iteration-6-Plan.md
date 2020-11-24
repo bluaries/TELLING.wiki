@@ -4,6 +4,7 @@
 1. Users can write an articles in click-to-read mode.
 2. Users can view an articles in click-to-read mode.
 3. Users can use search bar in homepage to search by category.
+4. The edit style on story content is available for user.
 
 ## Acceptance Criteria
 to be added.
