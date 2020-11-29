@@ -11,5 +11,10 @@
 3. All navigation links work correctly.
 4. Text including CSS styling is easy to read on the screen.
 
-## Retrospective and TA suggestions
-to be added.
+## Retrospective
+- ***What went well?***
+  - Articles in scroll can be written and viewed.
+- ***What didn't go well?***
+  - Still in progress on click-to-read feature.
+- ***What could have been improved?***
+  - Done a click-to-read feature as quickly as possible.
