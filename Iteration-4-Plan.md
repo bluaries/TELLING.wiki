@@ -11,7 +11,7 @@
 3. All navigation links work correctly.
 4. Text including CSS styling is easy to read on the screen.
 
-## Retrospective and TA suggestions
+## Retrospective
 **8 November 2020**
 - ***What went well?***
   - Register page and OAuth(with FB and google) are done.
@@ -22,6 +22,3 @@
   - Still in progress on feature create story page.
 - ***What could have been improved?***
   - Done a feature create story page.
-
-**TA's**
-- To be added.
