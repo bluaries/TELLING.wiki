@@ -1,13 +1,21 @@
 ## Iteration 6 Plan
-**Goal**: This iteration we'll improve our application to add search by category and continuous work on create and show a story page in click-to-read mode.
+**Goal**: This iteration, we eliminated the click-to-read feature for reasons of time. From now on, we'll be focusing on the key features that a novel writing application should have.
 ## Features
-1. Users can write an articles in click-to-read mode.
-2. Users can view an articles in click-to-read mode.
-3. Users can use search bar in homepage to search by category.
-4. The edit style on story content is available for user.
+1. Users can write an articles with bold, italic, underline and aligns.
+2. Users can create categories.
+3. Users can login by using Facebook.
+4. Users can create chapter name and see it on the story content page.
 
 ## Acceptance Criteria
-to be added.
+1. Bold, italic, underline and aligns can be used on the story writing page.
+2. Categories can be created by user not only admin.
+3. Facebook OAuth fixed.
+4. Chapter name can be created and shown.
 
 ## Retrospective and TA suggestions
-to be added.
+- ***What went well?***
+  - Writing styles, Categories creating and Facebook OAuth are finished on time.
+- ***What didn't go well?***
+  - Still in progress on chapter name feature.
+- ***What could have been improved?***
+  - Done a chapter name feature.
