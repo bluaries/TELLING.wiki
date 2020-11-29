@@ -14,8 +14,8 @@
 
 ## Retrospective
 - ***What went well?***
-  - Writing styles, Categories creating and Facebook OAuth are finished on time.
+  - Writing styles, and Facebook OAuth are finished on time.
 - ***What didn't go well?***
-  - Still in progress on chapter name feature.
+  - Still in progress on chapter name feature and adding categories feature.
 - ***What could have been improved?***
-  - Done a chapter name feature.
+  - Done a chapter name feature and adding categories feature.
