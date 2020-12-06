@@ -1,11 +1,11 @@
 ## Iteration 7 Plan
 **Goal**: This iteration, we are going to do the tasks that are incomplete from the last iteration.
 ## Features
-1. Users can create categories.
+1. Users can select categories.
 2. Users can create chapter name and see it on the story content page.
 
 ## Acceptance Criteria
-1. Categories can be created by user not only admin.
+1. Categories can be selected by user not only admin.
 2. Chapter name can be created and shown.
 
 ## Retrospective
