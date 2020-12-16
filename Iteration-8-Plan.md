@@ -12,6 +12,6 @@
 - ***What went well?***
   - Both features are finished on time.
 - ***What didn't go well?***
-  - It was the time before reading a book to prepare for the exam, so We could not be 100% dedicated to this project.
+  - It was the time before reading a book to prepare for the exam, so we could not be 100% dedicated to this project.
 - ***What could have been improved?***
   - We have to set aside a better time so that there is enough time both to prepare for exams and do project.
