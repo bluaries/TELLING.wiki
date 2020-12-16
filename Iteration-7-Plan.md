@@ -10,8 +10,8 @@
 
 ## Retrospective
 - ***What went well?***
-  - To be added.
+  - Both features are finished on time.
 - ***What didn't go well?***
-  - To be added.
+  - At the same time, this was a time when multiple projects had to be cleared. Therefore, we can't spend as much on this project as we should.
 - ***What could have been improved?***
-  - To be added.
+  - We need to set up a better schedule so that there is enough time for doing multiple projects at the same time.
